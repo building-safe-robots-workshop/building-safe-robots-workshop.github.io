@@ -8,6 +8,10 @@ schedule, submission details and financial sponsorship remain pending. The lates
 industrial collaborator and endorser, independently of financial sponsorship. Update pending details only
 when confirmed by the organizers.
 
+The organizers have also confirmed endorsement by the IEEE RAS Technical Committees
+on Robotics for Nuclear Environments and Surgical Robotics, and support from Franka
+Robotics. These support statements are included on the organizers page.
+
 ## Editing the website
 
 Start with [the manual editing guide](docs/editing.md). It maps visible sections

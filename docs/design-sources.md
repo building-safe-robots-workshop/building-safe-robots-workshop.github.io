@@ -1,5 +1,18 @@
 # ICRA 2027 website design and content sources
 
+## Support update — 28 November 2026
+
+The workshop organizer confirmed Surgical Robotics TC endorsement and Franka
+Robotics support in the website update request. The Surgical Robotics card follows
+the existing TC cards; the Franka Robotics card follows MTC on the organizers page.
+
+- Surgical Robotics TC name and scope: https://www.ieee-ras.org/surgical-robotics/
+- Franka Robotics company and research platform description: https://franka.de/
+- Official Franka Robotics logo, downloaded unmodified: https://franka.de/hubfs/logo-and-claim.svg
+  (stored as `images/franka-robotics.svg`).
+
+These statements describe support and endorsement without implying financial sponsorship.
+
 ## Industrial endorsement update — 28 October 2026
 
 NOKOV confirmed industrial collaboration and website endorsement in Amy Zhang's
